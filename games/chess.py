@@ -21,6 +21,7 @@ TEXT_COLOR = (0, 0, 0)
 PIECE_IMAGES = {}
 ASSET_PATH = os.path.join(os.path.dirname(__file__), "chess_assets")
 
+# Chess piece images sourced from https://greenchess.net/info.php?item=downloads
 for piece in ["wK","wQ","wR","wB","wN","wP","bK","bQ","bR","bB","bN","bP"]:
     img = pygame.image.load(os.path.join(ASSET_PATH, piece + ".png"))
     PIECE_IMAGES[piece] = pygame.transform.smoothscale(img, (SQUARE_SIZE, SQUARE_SIZE))
