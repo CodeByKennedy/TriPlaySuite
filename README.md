@@ -1,4 +1,4 @@
-# Tri Play Suite
+# TriPlay Suite
 
 Tri Play Suite is a collection of Python games, including:
 
