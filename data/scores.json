@@ -1,0 +1,53 @@
+{
+  "Zrri": {
+    "tic_tac_toe": {
+      "wins": 6,
+      "losses": 0,
+      "ties": 3,
+      "games_played": 9
+    },
+    "rng_guesser": {
+      "best_score": 92,
+      "games_played": 1
+    },
+    "chess": {
+      "wins": 2,
+      "losses": 0,
+      "games_played": 2
+    }
+  },
+  "Suelem": {
+    "tic_tac_toe": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0,
+      "games_played": 0
+    },
+    "rng_guesser": {
+      "best_score": null,
+      "games_played": 0
+    },
+    "chess": {
+      "wins": 0,
+      "losses": 0,
+      "games_played": 0
+    }
+  },
+  "Guest": {
+    "tic_tac_toe": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0,
+      "games_played": 0
+    },
+    "rng_guesser": {
+      "best_score": null,
+      "games_played": 0
+    },
+    "chess": {
+      "wins": 0,
+      "losses": 0,
+      "games_played": 0
+    }
+  }
+}
